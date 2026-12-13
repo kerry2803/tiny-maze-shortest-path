@@ -1,6 +1,6 @@
 import os
 i='/input/'
-n=os.listdir(i)[0]
+n,=os.listdir(i)
 f=open('/output/'+n,'w')
 t=open(i+n).read().split()[1:]
 while t:
@@ -9,4 +9,4 @@ while t:
  for x in q:
   for y in x-1,x+1,x-w,x+w:
    if g[y]!='#'and y not in d:d[y]=d[x]+1;q+=y,
- f.write(f"{d.get(g.find('E'),-1)}\n")
+ print(d.get(g.find('E'),-1),file=f)
