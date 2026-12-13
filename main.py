@@ -1,7 +1,7 @@
 import os
 i='/input/'
 n,=os.listdir(i)
-f=open('/output/'+n,'w')
+f=open('/output/'+n[:-2]+'out','w')
 t=open(i+n).read().split()[1:]
 while t:
  R,w=map(int,t[:2]);w+=1;g='#'.join(t[2:R+2])+'#'*w;t=t[R+2:]
